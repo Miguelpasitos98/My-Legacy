@@ -1,0 +1,5 @@
+# CrowdInjectV2 - Kit Mappings
+# Format: TeamID:Country/ClubName
+# One mapping per line
+
+686:England Championship/RefreXx

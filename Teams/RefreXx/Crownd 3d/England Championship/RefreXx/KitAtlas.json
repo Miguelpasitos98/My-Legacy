@@ -1,0 +1,58 @@
+{
+  "gridCols": 4,
+  "gridRows": 4,
+  "kitSize": 512,
+  "atlasSize": 2048,
+  "kitCount": 3,
+  "indices": [
+    0,
+    1,
+    2
+  ],
+  "sections": {
+    "Ultra": {
+      "probability": 1.0,
+      "indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Hardcore": {
+      "probability": 0.68,
+      "indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Heavy": {
+      "probability": 0.59,
+      "indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Pop": {
+      "probability": 0.5,
+      "indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Folk": {
+      "probability": 0.48,
+      "indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Neutral": {
+      "probability": 0.0,
+      "indices": []
+    }
+  }
+}
