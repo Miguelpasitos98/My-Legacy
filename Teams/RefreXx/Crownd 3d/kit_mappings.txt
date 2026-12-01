@@ -2,4 +2,5 @@
 # Format: TeamID:Country/ClubName
 # One mapping per line
 
+628:England Championship/Charlton
 686:England Championship/RefreXx
