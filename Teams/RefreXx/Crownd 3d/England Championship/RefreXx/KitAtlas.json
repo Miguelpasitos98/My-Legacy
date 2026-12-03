@@ -17,20 +17,41 @@
     "Ultra": {
       "probability": 1.0,
       "indices": [
-        3,
-        4,
-        5
+        0,
+        1,
+        2
       ]
     },
     "Hardcore": {
-      "probability": 0.65,
+      "probability": 0.94,
       "indices": [
-        3,
-        4,
-        5
+        0,
+        1,
+        2
       ]
     },
     "Heavy": {
+      "probability": 0.7,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "Pop": {
+      "probability": 0.6,
+      "indices": [
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    "Folk": {
       "probability": 0.4,
       "indices": [
         0,
@@ -38,33 +59,18 @@
         2,
         3,
         4,
-        5
+        5,
+        6
       ]
     },
-    "Pop": {
-      "probability": 0.3,
+    "Neutral": {
+      "probability": 0.1,
       "indices": [
         0,
         1,
         2,
         3,
         4,
-        5,
-        6
-      ]
-    },
-    "Folk": {
-      "probability": 0.2,
-      "indices": [
-        2,
-        5,
-        6
-      ]
-    },
-    "Neutral": {
-      "probability": 0.05,
-      "indices": [
-        2,
         5,
         6
       ]
